@@ -1,0 +1,8 @@
+<resources>
+    <string name="app_name">Inbox</string>
+    <string name="search_hint">Search</string>
+    <string name="menu_content_description">Menu</string>
+    <string name="search_content_description">Search</string>
+    <string name="star_content_description">Star</string>
+    <string name="edit_content_description">Compose</string>
+</resources>
